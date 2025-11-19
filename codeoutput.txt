@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "c:\Users\Adithya R\DL Project\code_MAIN.py", line 164, in <module>
+    resnet_model.save(resnet_path, save_format='tf')
+  File "C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\keras\src\utils\traceback_utils.py", line 122, in error_handler
+    raise e.with_traceback(filtered_tb) from None
+  File "C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\keras\src\saving\saving_api.py", line 69, in save_model
+    raise ValueError(
+ValueError: The `save_format` argument is deprecated in Keras 3. Please remove this argument and pass a file path with either `.keras` or `.h5` extension.Received: save_format=tf

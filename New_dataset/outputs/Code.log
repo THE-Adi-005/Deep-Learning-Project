@@ -1,0 +1,541 @@
+2025-10-14 23:48:04.336784: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Loading test data...
+Found 3606 files belonging to 252 classes.
+2025-10-14 23:48:08.881181: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Found 252 classes in test dataset.
+First 10 class names: ['accordion', 'active', 'aerobic', 'airline', 'alaska', 'anishinaabe', 'archery', 'automobile', 'backpacking', 'badminton']
+
+Loading saved models...
+Error loading ResNet50 model: Object of type ellipsis is not JSON serializable
+WARNING:absl:Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.
+EfficientNetV2B0 model loaded successfully.
+
+======================================================================
+PROCESSING EFFICIENTNETV2B0 MODEL
+======================================================================
+Generating predictions...
+
+[1m  1/113[0m [37m====================[0m [1m6:44[0m 4s/step
+[1m  2/113[0m [37m====================[0m [1m30s[0m 278ms/step
+[1m  3/113[0m [37m====================[0m [1m29s[0m 270ms/step
+[1m  4/113[0m [37m====================[0m [1m29s[0m 272ms/step
+[1m  5/113[0m [37m====================[0m [1m29s[0m 272ms/step
+[1m  6/113[0m [32m=[0m[37m===================[0m [1m28s[0m 270ms/step
+[1m  7/113[0m [32m=[0m[37m===================[0m [1m28s[0m 267ms/step
+[1m  8/113[0m [32m=[0m[37m===================[0m [1m27s[0m 266ms/step
+[1m  9/113[0m [32m=[0m[37m===================[0m [1m27s[0m 269ms/step
+[1m 10/113[0m [32m=[0m[37m===================[0m [1m27s[0m 269ms/step
+[1m 11/113[0m [32m=[0m[37m===================[0m [1m27s[0m 268ms/step
+[1m 12/113[0m [32m==[0m[37m==================[0m [1m27s[0m 267ms/step
+[1m 13/113[0m [32m==[0m[37m==================[0m [1m26s[0m 267ms/step
+[1m 14/113[0m [32m==[0m[37m==================[0m [1m26s[0m 266ms/step
+[1m 15/113[0m [32m==[0m[37m==================[0m [1m26s[0m 266ms/step
+[1m 16/113[0m [32m==[0m[37m==================[0m [1m25s[0m 265ms/step
+[1m 17/113[0m [32m===[0m[37m=================[0m [1m25s[0m 266ms/step
+[1m 18/113[0m [32m===[0m[37m=================[0m [1m25s[0m 265ms/step
+[1m 19/113[0m [32m===[0m[37m=================[0m [1m24s[0m 265ms/step
+[1m 20/113[0m [32m===[0m[37m=================[0m [1m24s[0m 265ms/step
+[1m 21/113[0m [32m===[0m[37m=================[0m [1m24s[0m 264ms/step
+[1m 22/113[0m [32m===[0m[37m=================[0m [1m24s[0m 264ms/step
+[1m 23/113[0m [32m====[0m[37m================[0m [1m23s[0m 264ms/step
+[1m 24/113[0m [32m====[0m[37m================[0m [1m23s[0m 264ms/step
+[1m 25/113[0m [32m====[0m[37m================[0m [1m23s[0m 264ms/step
+[1m 26/113[0m [32m====[0m[37m================[0m [1m22s[0m 264ms/step
+[1m 27/113[0m [32m====[0m[37m================[0m [1m22s[0m 263ms/step
+[1m 28/113[0m [32m====[0m[37m================[0m [1m22s[0m 264ms/step
+[1m 29/113[0m [32m=====[0m[37m===============[0m [1m22s[0m 263ms/step
+[1m 30/113[0m [32m=====[0m[37m===============[0m [1m21s[0m 263ms/step
+[1m 31/113[0m [32m=====[0m[37m===============[0m [1m21s[0m 264ms/step
+[1m 32/113[0m [32m=====[0m[37m===============[0m [1m21s[0m 264ms/step
+[1m 33/113[0m [32m=====[0m[37m===============[0m [1m21s[0m 264ms/step
+[1m 34/113[0m [32m======[0m[37m==============[0m [1m20s[0m 264ms/step
+[1m 35/113[0m [32m======[0m[37m==============[0m [1m20s[0m 264ms/step
+[1m 36/113[0m [32m======[0m[37m==============[0m [1m20s[0m 264ms/step
+[1m 37/113[0m [32m======[0m[37m==============[0m [1m20s[0m 264ms/step
+[1m 38/113[0m [32m======[0m[37m==============[0m [1m19s[0m 264ms/step
+[1m 39/113[0m [32m======[0m[37m==============[0m [1m19s[0m 264ms/step
+[1m 40/113[0m [32m=======[0m[37m=============[0m [1m19s[0m 264ms/step
+[1m 41/113[0m [32m=======[0m[37m=============[0m [1m19s[0m 264ms/step
+[1m 42/113[0m [32m=======[0m[37m=============[0m [1m18s[0m 265ms/step
+[1m 43/113[0m [32m=======[0m[37m=============[0m [1m18s[0m 265ms/step
+[1m 44/113[0m [32m=======[0m[37m=============[0m [1m18s[0m 265ms/step
+[1m 45/113[0m [32m=======[0m[37m=============[0m [1m18s[0m 265ms/step
+[1m 46/113[0m [32m========[0m[37m============[0m [1m17s[0m 265ms/step
+[1m 47/113[0m [32m========[0m[37m============[0m [1m17s[0m 265ms/step
+[1m 48/113[0m [32m========[0m[37m============[0m [1m17s[0m 265ms/step
+[1m 49/113[0m [32m========[0m[37m============[0m [1m16s[0m 265ms/step
+[1m 50/113[0m [32m========[0m[37m============[0m [1m16s[0m 265ms/step
+[1m 51/113[0m [32m=========[0m[37m===========[0m [1m16s[0m 265ms/step
+[1m 52/113[0m [32m=========[0m[37m===========[0m [1m16s[0m 266ms/step
+[1m 53/113[0m [32m=========[0m[37m===========[0m [1m15s[0m 266ms/step
+[1m 54/113[0m [32m=========[0m[37m===========[0m [1m15s[0m 266ms/step
+[1m 55/113[0m [32m=========[0m[37m===========[0m [1m15s[0m 266ms/step
+[1m 56/113[0m [32m=========[0m[37m===========[0m [1m15s[0m 266ms/step
+[1m 57/113[0m [32m==========[0m[37m==========[0m [1m14s[0m 266ms/step
+[1m 58/113[0m [32m==========[0m[37m==========[0m [1m14s[0m 267ms/step
+[1m 59/113[0m [32m==========[0m[37m==========[0m [1m14s[0m 267ms/step
+[1m 60/113[0m [32m==========[0m[37m==========[0m [1m14s[0m 267ms/step
+[1m 61/113[0m [32m==========[0m[37m==========[0m [1m13s[0m 267ms/step
+[1m 62/113[0m [32m==========[0m[37m==========[0m [1m13s[0m 268ms/step
+[1m 63/113[0m [32m===========[0m[37m=========[0m [1m13s[0m 268ms/step
+[1m 64/113[0m [32m===========[0m[37m=========[0m [1m13s[0m 267ms/step
+[1m 65/113[0m [32m===========[0m[37m=========[0m [1m12s[0m 267ms/step
+[1m 66/113[0m [32m===========[0m[37m=========[0m [1m12s[0m 267ms/step
+[1m 67/113[0m [32m===========[0m[37m=========[0m [1m12s[0m 267ms/step
+[1m 68/113[0m [32m============[0m[37m========[0m [1m12s[0m 267ms/step
+[1m 69/113[0m [32m============[0m[37m========[0m [1m11s[0m 268ms/step
+[1m 70/113[0m [32m============[0m[37m========[0m [1m11s[0m 268ms/step
+[1m 71/113[0m [32m============[0m[37m========[0m [1m11s[0m 268ms/step
+[1m 72/113[0m [32m============[0m[37m========[0m [1m10s[0m 268ms/step
+[1m 73/113[0m [32m============[0m[37m========[0m [1m10s[0m 267ms/step
+[1m 74/113[0m [32m=============[0m[37m=======[0m [1m10s[0m 267ms/step
+[1m 75/113[0m [32m=============[0m[37m=======[0m [1m10s[0m 267ms/step
+[1m 76/113[0m [32m=============[0m[37m=======[0m [1m9s[0m 268ms/step 
+[1m 77/113[0m [32m=============[0m[37m=======[0m [1m9s[0m 267ms/step
+[1m 78/113[0m [32m=============[0m[37m=======[0m [1m9s[0m 268ms/step
+[1m 79/113[0m [32m=============[0m[37m=======[0m [1m9s[0m 268ms/step
+[1m 80/113[0m [32m==============[0m[37m======[0m [1m8s[0m 268ms/step
+[1m 81/113[0m [32m==============[0m[37m======[0m [1m8s[0m 268ms/step
+[1m 82/113[0m [32m==============[0m[37m======[0m [1m8s[0m 268ms/step
+[1m 83/113[0m [32m==============[0m[37m======[0m [1m8s[0m 268ms/step
+[1m 84/113[0m [32m==============[0m[37m======[0m [1m7s[0m 269ms/step
+[1m 85/113[0m [32m===============[0m[37m=====[0m [1m7s[0m 269ms/step
+[1m 86/113[0m [32m===============[0m[37m=====[0m [1m7s[0m 269ms/step
+[1m 87/113[0m [32m===============[0m[37m=====[0m [1m7s[0m 269ms/step
+[1m 88/113[0m [32m===============[0m[37m=====[0m [1m6s[0m 269ms/step
+[1m 89/113[0m [32m===============[0m[37m=====[0m [1m6s[0m 270ms/step
+[1m 90/113[0m [32m===============[0m[37m=====[0m [1m6s[0m 270ms/step
+[1m 91/113[0m [32m================[0m[37m====[0m [1m5s[0m 270ms/step
+[1m 92/113[0m [32m================[0m[37m====[0m [1m5s[0m 270ms/step
+[1m 93/113[0m [32m================[0m[37m====[0m [1m5s[0m 271ms/step
+[1m 94/113[0m [32m================[0m[37m====[0m [1m5s[0m 271ms/step
+[1m 95/113[0m [32m================[0m[37m====[0m [1m4s[0m 271ms/step
+[1m 96/113[0m [32m================[0m[37m====[0m [1m4s[0m 270ms/step
+[1m 97/113[0m [32m=================[0m[37m===[0m [1m4s[0m 270ms/step
+[1m 98/113[0m [32m=================[0m[37m===[0m [1m4s[0m 271ms/step
+[1m 99/113[0m [32m=================[0m[37m===[0m [1m3s[0m 271ms/step
+[1m100/113[0m [32m=================[0m[37m===[0m [1m3s[0m 271ms/step
+[1m101/113[0m [32m=================[0m[37m===[0m [1m3s[0m 271ms/step
+[1m102/113[0m [32m==================[0m[37m==[0m [1m2s[0m 271ms/step
+[1m103/113[0m [32m==================[0m[37m==[0m [1m2s[0m 271ms/step
+[1m104/113[0m [32m==================[0m[37m==[0m [1m2s[0m 271ms/step
+[1m105/113[0m [32m==================[0m[37m==[0m [1m2s[0m 271ms/step
+[1m106/113[0m [32m==================[0m[37m==[0m [1m1s[0m 271ms/step
+[1m107/113[0m [32m==================[0m[37m==[0m [1m1s[0m 271ms/step
+[1m108/113[0m [32m===================[0m[37m=[0m [1m1s[0m 271ms/step
+[1m109/113[0m [32m===================[0m[37m=[0m [1m1s[0m 272ms/step
+[1m110/113[0m [32m===================[0m[37m=[0m [1m0s[0m 271ms/step
+[1m111/113[0m [32m===================[0m[37m=[0m [1m0s[0m 271ms/step
+[1m112/113[0m [32m===================[0m[37m=[0m [1m0s[0m 271ms/step
+[1m113/113[0m [32m====================[0m[37m[0m [1m0s[0m 295ms/step
+[1m113/113[0m [32m====================[0m[37m[0m [1m37s[0m 295ms/step
+2025-10-14 23:48:50.472367: I tensorflow/core/framework/local_rendezvous.cc:407] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+Generated 3606 predictions.
+
+============================================================
+Generating Top-20 confusion matrix for EfficientNetV2B0
+============================================================
+
+Top 20 classes by sample count in test set:
+  1. fishing: 138 samples
+  2. bicycling: 124 samples
+  3. standing: 119 samples
+  4. carpentry: 85 samples
+  5. skiing: 78 samples
+  6. yoga: 70 samples
+  7. sitting: 67 samples
+  8. farming: 52 samples
+  9. running: 52 samples
+  10. cooking: 50 samples
+  11. aerobic: 48 samples
+  12. canoeing: 44 samples
+  13. horse: 44 samples
+  14. skateboarding: 44 samples
+  15. swimming: 41 samples
+  16. tennis: 41 samples
+  17. ballet: 40 samples
+  18. basketball: 39 samples
+  19. painting: 38 samples
+  20. skating: 38 samples
+
+Filtered data: 1252 samples from top 20 classes
+Accuracy on top 20 classes: 0.2796 (27.96%)
+
+Per-class accuracy for top 20 classes:
+  fishing: 0.0000 (0.00%)
+  bicycling: 0.9828 (98.28%)
+  standing: 0.0000 (0.00%)
+  carpentry: 1.0000 (100.00%)
+  skiing: 0.0000 (0.00%)
+c:\Users\Adithya R\DL Project\Confusion.py:96: RuntimeWarning: invalid value encountered in divide
+  per_class_acc = cm.diagonal() / cm.sum(axis=1)
+  yoga: 0.0000 (0.00%)
+  sitting: 0.0000 (0.00%)
+  farming: 0.0000 (0.00%)
+  running: 0.0000 (0.00%)
+  cooking: 0.9318 (93.18%)
+  aerobic: 0.9487 (94.87%)
+  canoeing: 0.9706 (97.06%)
+  horse: 0.0000 (0.00%)
+  skateboarding: 0.0000 (0.00%)
+  swimming: 0.0270 (2.70%)
+  tennis: nan (nan%)
+  ballet: 0.7742 (77.42%)
+  basketball: 0.9722 (97.22%)
+  painting: 0.0000 (0.00%)
+  skating: nan (nan%)
+
+Saved confusion matrix CSV to C:\Users\Adithya R\DL Project\New_dataset\outputs\EfficientNetV2B0_top_20_confusion_matrix.csv
+Saved confusion matrix plot to C:\Users\Adithya R\DL Project\New_dataset\outputs\EfficientNetV2B0_top_20_confusion_matrix.png
+
+Generating detailed classification report for EfficientNetV2B0...
+Saved classification report to C:\Users\Adithya R\DL Project\New_dataset\outputs\EfficientNetV2B0_top_20_classification_report.csv
+
+======================================================================
+SUMMARY
+======================================================================
+           Model  Top-K  Accuracy  Mean Per-Class Accuracy
+EfficientNetV2B0     20  0.279553                      NaN
+
+Saved summary to C:\Users\Adithya R\DL Project\New_dataset\outputs\top_20_models_summary.csv
+
+======================================================================
+ALL PROCESSING COMPLETE!
+All outputs saved to: C:\Users\Adithya R\DL Project\New_dataset\outputs
+======================================================================
+
+[Done] exited with code=0 in 56.481 seconds
+
+[Running] python -u "c:\Users\Adithya R\DL Project\Confusion.py"
+2025-10-14 23:51:40.982193: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/attr_value.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/tensor.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/resource_handle.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/tensor_shape.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/types.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/full_type.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/function.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/node_def.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/op_def.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/graph.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/graph_debug_info.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/versions.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/protobuf/config.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at xla/tsl/protobuf/coordination_config.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/cost_graph.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/step_stats.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/allocation_description.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/tensor_description.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/protobuf/cluster.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/protobuf/debug.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+2025-10-14 23:51:45.459116: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Loading test data...
+Found 3606 files belonging to 252 classes.
+2025-10-14 23:51:50.205265: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Found 252 classes in test dataset.
+First 10 class names: ['accordion', 'active', 'aerobic', 'airline', 'alaska', 'anishinaabe', 'archery', 'automobile', 'backpacking', 'badminton']
+
+Loading saved models...
+Rebuilding ResNet50 architecture...
+Loading ResNet50 weights...
+Traceback (most recent call last):
+  File "c:\Users\Adithya R\DL Project\Confusion.py", line 88, in <module>
+    resnet_model.load_weights(RESNET_MODEL_PATH)
+  File "C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\keras\src\utils\traceback_utils.py", line 122, in error_handler
+    raise e.with_traceback(filtered_tb) from None
+  File "C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\keras\src\legacy\saving\legacy_h5_format.py", line 440, in _set_weights
+    raise ValueError(
+ValueError: Shape mismatch in layer #2 (named dense_1)for weight dense_1/kernel. Weight expects shape (256, 252). Received saved weight with shape (256, 259)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\Users\Adithya R\DL Project\Confusion.py", line 91, in <module>
+    print(f"\u274c Error loading ResNet50 model: {e}")
+  File "C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+
+[Done] exited with code=1 in 12.652 seconds
+
+[Running] python -u "c:\Users\Adithya R\DL Project\Confusion.py"
+2025-10-14 23:52:38.981469: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/attr_value.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/tensor.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/resource_handle.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/tensor_shape.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/types.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/full_type.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/function.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/node_def.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/op_def.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/graph.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/graph_debug_info.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/versions.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/protobuf/config.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at xla/tsl/protobuf/coordination_config.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/cost_graph.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/step_stats.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/allocation_description.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/framework/tensor_description.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/protobuf/cluster.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+C:\Users\Adithya R\AppData\Local\Programs\Python\Python39\lib\site-packages\google\protobuf\runtime_version.py:98: UserWarning: Protobuf gencode version 5.28.3 is exactly one major version older than the runtime version 6.31.1 at tensorflow/core/protobuf/debug.proto. Please update the gencode to avoid compatibility violations in the next runtime release.
+  warnings.warn(
+2025-10-14 23:52:43.402512: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Loading test data...
+Found 3606 files belonging to 252 classes.
+2025-10-14 23:52:48.095759: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Found 252 classes in test dataset.
+First 10 class names: ['accordion', 'active', 'aerobic', 'airline', 'alaska', 'anishinaabe', 'archery', 'automobile', 'backpacking', 'badminton']
+
+Loading saved models...
+Rebuilding ResNet50 architecture...
+Loading ResNet50 weights...
+Error loading ResNet50 model: Shape mismatch in layer #2 (named dense_1)for weight dense_1/kernel. Weight expects shape (256, 252). Received saved weight with shape (256, 259)
+Trying to load complete model with compile=False...
+Second attempt failed: Object of type ellipsis is not JSON serializable
+
+Rebuilding EfficientNetV2B0 architecture...
+Loading EfficientNetV2B0 weights...
+Error loading EfficientNetV2B0 model: Shape mismatch in layer #2 (named dense_3)for weight dense_3/kernel. Weight expects shape (256, 252). Received saved weight with shape (256, 259)
+Trying to load complete model with compile=False...
+EfficientNetV2B0 model loaded successfully (without compilation).
+
+======================================================================
+PROCESSING EFFICIENTNETV2B0 MODEL
+======================================================================
+Generating predictions...
+
+[1m  1/113[0m [37m====================[0m [1m5:24[0m 3s/step
+[1m  2/113[0m [37m====================[0m [1m33s[0m 298ms/step
+[1m  3/113[0m [37m====================[0m [1m31s[0m 291ms/step
+[1m  4/113[0m [37m====================[0m [1m31s[0m 287ms/step
+[1m  5/113[0m [37m====================[0m [1m31s[0m 288ms/step
+[1m  6/113[0m [32m=[0m[37m===================[0m [1m30s[0m 284ms/step
+[1m  7/113[0m [32m=[0m[37m===================[0m [1m30s[0m 283ms/step
+[1m  8/113[0m [32m=[0m[37m===================[0m [1m29s[0m 284ms/step
+[1m  9/113[0m [32m=[0m[37m===================[0m [1m29s[0m 283ms/step
+[1m 10/113[0m [32m=[0m[37m===================[0m [1m29s[0m 283ms/step
+[1m 11/113[0m [32m=[0m[37m===================[0m [1m28s[0m 282ms/step
+[1m 12/113[0m [32m==[0m[37m==================[0m [1m28s[0m 285ms/step
+[1m 13/113[0m [32m==[0m[37m==================[0m [1m28s[0m 285ms/step
+[1m 14/113[0m [32m==[0m[37m==================[0m [1m28s[0m 286ms/step
+[1m 15/113[0m [32m==[0m[37m==================[0m [1m28s[0m 286ms/step
+[1m 16/113[0m [32m==[0m[37m==================[0m [1m27s[0m 285ms/step
+[1m 17/113[0m [32m===[0m[37m=================[0m [1m27s[0m 285ms/step
+[1m 18/113[0m [32m===[0m[37m=================[0m [1m27s[0m 286ms/step
+[1m 19/113[0m [32m===[0m[37m=================[0m [1m26s[0m 285ms/step
+[1m 20/113[0m [32m===[0m[37m=================[0m [1m26s[0m 285ms/step
+[1m 21/113[0m [32m===[0m[37m=================[0m [1m26s[0m 285ms/step
+[1m 22/113[0m [32m===[0m[37m=================[0m [1m25s[0m 283ms/step
+[1m 23/113[0m [32m====[0m[37m================[0m [1m25s[0m 283ms/step
+[1m 24/113[0m [32m====[0m[37m================[0m [1m25s[0m 282ms/step
+[1m 25/113[0m [32m====[0m[37m================[0m [1m24s[0m 283ms/step
+[1m 26/113[0m [32m====[0m[37m================[0m [1m24s[0m 284ms/step
+[1m 27/113[0m [32m====[0m[37m================[0m [1m24s[0m 283ms/step
+[1m 28/113[0m [32m====[0m[37m================[0m [1m24s[0m 283ms/step
+[1m 29/113[0m [32m=====[0m[37m===============[0m [1m23s[0m 283ms/step
+[1m 30/113[0m [32m=====[0m[37m===============[0m [1m23s[0m 282ms/step
+[1m 31/113[0m [32m=====[0m[37m===============[0m [1m23s[0m 283ms/step
+[1m 32/113[0m [32m=====[0m[37m===============[0m [1m22s[0m 282ms/step
+[1m 33/113[0m [32m=====[0m[37m===============[0m [1m22s[0m 282ms/step
+[1m 34/113[0m [32m======[0m[37m==============[0m [1m22s[0m 283ms/step
+[1m 35/113[0m [32m======[0m[37m==============[0m [1m22s[0m 282ms/step
+[1m 36/113[0m [32m======[0m[37m==============[0m [1m21s[0m 283ms/step
+[1m 37/113[0m [32m======[0m[37m==============[0m [1m21s[0m 283ms/step
+[1m 38/113[0m [32m======[0m[37m==============[0m [1m21s[0m 284ms/step
+[1m 39/113[0m [32m======[0m[37m==============[0m [1m20s[0m 284ms/step
+[1m 40/113[0m [32m=======[0m[37m=============[0m [1m20s[0m 283ms/step
+[1m 41/113[0m [32m=======[0m[37m=============[0m [1m20s[0m 283ms/step
+[1m 42/113[0m [32m=======[0m[37m=============[0m [1m20s[0m 282ms/step
+[1m 43/113[0m [32m=======[0m[37m=============[0m [1m19s[0m 282ms/step
+[1m 44/113[0m [32m=======[0m[37m=============[0m [1m19s[0m 284ms/step
+[1m 45/113[0m [32m=======[0m[37m=============[0m [1m19s[0m 284ms/step
+[1m 46/113[0m [32m========[0m[37m============[0m [1m19s[0m 284ms/step
+[1m 47/113[0m [32m========[0m[37m============[0m [1m18s[0m 284ms/step
+[1m 48/113[0m [32m========[0m[37m============[0m [1m18s[0m 284ms/step
+[1m 49/113[0m [32m========[0m[37m============[0m [1m18s[0m 284ms/step
+[1m 50/113[0m [32m========[0m[37m============[0m [1m17s[0m 283ms/step
+[1m 51/113[0m [32m=========[0m[37m===========[0m [1m17s[0m 284ms/step
+[1m 52/113[0m [32m=========[0m[37m===========[0m [1m17s[0m 284ms/step
+[1m 53/113[0m [32m=========[0m[37m===========[0m [1m17s[0m 284ms/step
+[1m 54/113[0m [32m=========[0m[37m===========[0m [1m16s[0m 284ms/step
+[1m 55/113[0m [32m=========[0m[37m===========[0m [1m16s[0m 285ms/step
+[1m 56/113[0m [32m=========[0m[37m===========[0m [1m16s[0m 286ms/step
+[1m 57/113[0m [32m==========[0m[37m==========[0m [1m15s[0m 286ms/step
+[1m 58/113[0m [32m==========[0m[37m==========[0m [1m15s[0m 286ms/step
+[1m 59/113[0m [32m==========[0m[37m==========[0m [1m15s[0m 285ms/step
+[1m 60/113[0m [32m==========[0m[37m==========[0m [1m15s[0m 285ms/step
+[1m 61/113[0m [32m==========[0m[37m==========[0m [1m14s[0m 285ms/step
+[1m 62/113[0m [32m==========[0m[37m==========[0m [1m14s[0m 286ms/step
+[1m 63/113[0m [32m===========[0m[37m=========[0m [1m14s[0m 286ms/step
+[1m 64/113[0m [32m===========[0m[37m=========[0m [1m14s[0m 286ms/step
+[1m 65/113[0m [32m===========[0m[37m=========[0m [1m13s[0m 286ms/step
+[1m 66/113[0m [32m===========[0m[37m=========[0m [1m13s[0m 286ms/step
+[1m 67/113[0m [32m===========[0m[37m=========[0m [1m13s[0m 286ms/step
+[1m 68/113[0m [32m============[0m[37m========[0m [1m12s[0m 287ms/step
+[1m 69/113[0m [32m============[0m[37m========[0m [1m12s[0m 287ms/step
+[1m 70/113[0m [32m============[0m[37m========[0m [1m12s[0m 287ms/step
+[1m 71/113[0m [32m============[0m[37m========[0m [1m12s[0m 286ms/step
+[1m 72/113[0m [32m============[0m[37m========[0m [1m11s[0m 286ms/step
+[1m 73/113[0m [32m============[0m[37m========[0m [1m11s[0m 286ms/step
+[1m 74/113[0m [32m=============[0m[37m=======[0m [1m11s[0m 286ms/step
+[1m 75/113[0m [32m=============[0m[37m=======[0m [1m10s[0m 286ms/step
+[1m 76/113[0m [32m=============[0m[37m=======[0m [1m10s[0m 286ms/step
+[1m 77/113[0m [32m=============[0m[37m=======[0m [1m10s[0m 286ms/step
+[1m 78/113[0m [32m=============[0m[37m=======[0m [1m10s[0m 286ms/step
+[1m 79/113[0m [32m=============[0m[37m=======[0m [1m9s[0m 285ms/step 
+[1m 80/113[0m [32m==============[0m[37m======[0m [1m9s[0m 286ms/step
+[1m 81/113[0m [32m==============[0m[37m======[0m [1m9s[0m 286ms/step
+[1m 82/113[0m [32m==============[0m[37m======[0m [1m8s[0m 286ms/step
+[1m 83/113[0m [32m==============[0m[37m======[0m [1m8s[0m 286ms/step
+[1m 84/113[0m [32m==============[0m[37m======[0m [1m8s[0m 286ms/step
+[1m 85/113[0m [32m===============[0m[37m=====[0m [1m7s[0m 286ms/step
+[1m 86/113[0m [32m===============[0m[37m=====[0m [1m7s[0m 286ms/step
+[1m 87/113[0m [32m===============[0m[37m=====[0m [1m7s[0m 286ms/step
+[1m 88/113[0m [32m===============[0m[37m=====[0m [1m7s[0m 285ms/step
+[1m 89/113[0m [32m===============[0m[37m=====[0m [1m6s[0m 285ms/step
+[1m 90/113[0m [32m===============[0m[37m=====[0m [1m6s[0m 285ms/step
+[1m 91/113[0m [32m================[0m[37m====[0m [1m6s[0m 285ms/step
+[1m 92/113[0m [32m================[0m[37m====[0m [1m5s[0m 285ms/step
+[1m 93/113[0m [32m================[0m[37m====[0m [1m5s[0m 284ms/step
+[1m 94/113[0m [32m================[0m[37m====[0m [1m5s[0m 284ms/step
+[1m 95/113[0m [32m================[0m[37m====[0m [1m5s[0m 284ms/step
+[1m 96/113[0m [32m================[0m[37m====[0m [1m4s[0m 283ms/step
+[1m 97/113[0m [32m=================[0m[37m===[0m [1m4s[0m 283ms/step
+[1m 98/113[0m [32m=================[0m[37m===[0m [1m4s[0m 283ms/step
+[1m 99/113[0m [32m=================[0m[37m===[0m [1m3s[0m 283ms/step
+[1m100/113[0m [32m=================[0m[37m===[0m [1m3s[0m 283ms/step
+[1m101/113[0m [32m=================[0m[37m===[0m [1m3s[0m 282ms/step
+[1m102/113[0m [32m==================[0m[37m==[0m [1m3s[0m 282ms/step
+[1m103/113[0m [32m==================[0m[37m==[0m [1m2s[0m 282ms/step
+[1m104/113[0m [32m==================[0m[37m==[0m [1m2s[0m 282ms/step
+[1m105/113[0m [32m==================[0m[37m==[0m [1m2s[0m 282ms/step
+[1m106/113[0m [32m==================[0m[37m==[0m [1m1s[0m 282ms/step
+[1m107/113[0m [32m==================[0m[37m==[0m [1m1s[0m 282ms/step
+[1m108/113[0m [32m===================[0m[37m=[0m [1m1s[0m 282ms/step
+[1m109/113[0m [32m===================[0m[37m=[0m [1m1s[0m 282ms/step
+[1m110/113[0m [32m===================[0m[37m=[0m [1m0s[0m 282ms/step
+[1m111/113[0m [32m===================[0m[37m=[0m [1m0s[0m 282ms/step
+[1m112/113[0m [32m===================[0m[37m=[0m [1m0s[0m 282ms/step
+[1m113/113[0m [32m====================[0m[37m[0m [1m0s[0m 308ms/step
+[1m113/113[0m [32m====================[0m[37m[0m [1m37s[0m 308ms/step
+2025-10-14 23:53:33.750147: I tensorflow/core/framework/local_rendezvous.cc:407] Local rendezvous is aborting with status: OUT_OF_RANGE: End of sequence
+Generated 3606 predictions.
+
+============================================================
+Generating Top-20 confusion matrix for EfficientNetV2B0
+============================================================
+
+Top 20 classes by sample count in test set:
+  1. fishing: 138 samples
+  2. bicycling: 124 samples
+  3. standing: 119 samples
+  4. carpentry: 85 samples
+  5. skiing: 78 samples
+  6. yoga: 70 samples
+  7. sitting: 67 samples
+  8. farming: 52 samples
+  9. running: 52 samples
+  10. cooking: 50 samples
+  11. aerobic: 48 samples
+  12. canoeing: 44 samples
+  13. horse: 44 samples
+  14. skateboarding: 44 samples
+  15. swimming: 41 samples
+  16. tennis: 41 samples
+  17. ballet: 40 samples
+  18. basketball: 39 samples
+  19. painting: 38 samples
+  20. skating: 38 samples
+
+Filtered data: 1252 samples from top 20 classes
+Accuracy on top 20 classes: 0.2796 (27.96%)
+
+Per-class accuracy for top 20 classes:
+  fishing: 0.0000 (0.00%)
+  bicycling: 0.9828 (98.28%)
+  standing: 0.0000 (0.00%)
+  carpentry: 1.0000 (100.00%)
+  skiing: 0.0000 (0.00%)
+  yoga: 0.0000 (0.00%)c:\Users\Adithya R\DL Project\Confusion.py:158: RuntimeWarning: invalid value encountered in divide
+  per_class_acc = cm.diagonal() / cm.sum(axis=1)
+
+  sitting: 0.0000 (0.00%)
+  farming: 0.0000 (0.00%)
+  running: 0.0000 (0.00%)
+  cooking: 0.9318 (93.18%)
+  aerobic: 0.9487 (94.87%)
+  canoeing: 0.9706 (97.06%)
+  horse: 0.0000 (0.00%)
+  skateboarding: 0.0000 (0.00%)
+  swimming: 0.0270 (2.70%)
+  tennis: nan (nan%)
+  ballet: 0.7742 (77.42%)
+  basketball: 0.9722 (97.22%)
+  painting: 0.0000 (0.00%)
+  skating: nan (nan%)
+
+Saved confusion matrix CSV to C:\Users\Adithya R\DL Project\New_dataset\outputs\EfficientNetV2B0_top_20_confusion_matrix.csv
+Saved confusion matrix plot to C:\Users\Adithya R\DL Project\New_dataset\outputs\EfficientNetV2B0_top_20_confusion_matrix.png
+
+Generating detailed classification report for EfficientNetV2B0...
+Saved classification report to C:\Users\Adithya R\DL Project\New_dataset\outputs\EfficientNetV2B0_top_20_classification_report.csv
+
+======================================================================
+SUMMARY
+======================================================================
+           Model  Top-K  Accuracy  Mean Per-Class Accuracy
+EfficientNetV2B0     20  0.279553                      NaN
+
+Saved summary to C:\Users\Adithya R\DL Project\New_dataset\outputs\top_20_models_summary.csv
+
+======================================================================
+ALL PROCESSING COMPLETE!
+All outputs saved to: C:\Users\Adithya R\DL Project\New_dataset\outputs
+======================================================================
+
+[Done] exited with code=0 in 58.987 seconds
+
